@@ -1,0 +1,5 @@
+480 START 4
+500 stage:s01a
+2500 SELECT 4
+2620 shot
+2640 end

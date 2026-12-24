@@ -1,0 +1,13 @@
+NAME MGSI
+#include <eikon.rh>
+#include <avkon.rh>
+#include <avkon.rsg>
+#include <appinfo.rh>
+RESOURCE RSS_SIGNATURE { }
+RESOURCE TBUF r_default_document_name { buf = ""; }
+RESOURCE EIK_APP_INFO { }
+RESOURCE LOCALISABLE_APP_INFO r_mgs_info
+{
+    short_caption = "Metal Gear Solid";
+    caption_and_icon = CAPTION_AND_ICON_INFO { caption = "Metal Gear Solid"; number_of_icons = 1; icon_file = "\\resource\\apps\\mgs_aif.mbm"; };
+}
