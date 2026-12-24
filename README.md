@@ -7,7 +7,7 @@ Metal Gear Solid Integral (PlayStation, Japan 1999) running **natively on Symbia
 | `MGSIntegral_S60v3.sisx` | Nokia E72 and other S60 3rd Edition phones | 320x240 |
 | `MGSIntegral_E6_640x480.sisx` | Nokia E6 (Symbian^3) | 320x240 picture, enlarged to the full 640x480 screen by the graphics chip; touch launcher |
 
-**No game data is included**, and no ready-made .sisx. You need your own discs: Disc 1 (SLPM-86247) and Disc 2 (SLPM-86248), as `.bin` files of 2352 byte sectors.
+**No game data is included**, You need your own discs: Disc 1 (SLPM-86247) and Disc 2 (SLPM-86248), as `.bin` files of 2352 byte sectors.
 
 ## Features
 - Software renderer in whole-number and ARM assembler code: no graphics chip or float unit needed on the E72
